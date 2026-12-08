@@ -34,6 +34,7 @@ aliases:
     sky: skyline --year 2020-2026 --output /tmp/gh-skyline.stl
     icl: issue close
     i2ai: issue edit --add-assignee @copilot
+    work: status --org ocbe-uio
 # The path to a unix socket through which send HTTP connections. If blank, HTTP traffic will be handled by net/http.DefaultTransport.
 http_unix_socket:
 # What web browser gh should use when opening URLs. If blank, will refer to environment.

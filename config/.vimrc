@@ -21,6 +21,7 @@ set number
 set noexpandtab
 colorscheme slate
 let g:loaded_matchparen = 1
+set colorcolumn=80
 
 " Plug-Vim
 call plug#begin()

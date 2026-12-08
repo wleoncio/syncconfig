@@ -364,7 +364,8 @@
     "workbench.editor.tabSizing": "shrink",
     "workbench.editorAssociations": {
         "*.copilotmd": "vscode.markdown.preview.editor",
-        "*.pdf": "default"
+        "*.pdf": "default",
+        "manifest.xml": "default"
     },
     "workbench.enableExperiments": false,
     "workbench.iconTheme": "material-icon-theme",
