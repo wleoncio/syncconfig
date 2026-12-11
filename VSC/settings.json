@@ -353,7 +353,9 @@
         "terminal.ansiRed": "#ff0000",
         "terminal.ansiWhite": "#fff",
         "terminal.ansiYellow": "#ffaa00",
-        "terminal.border": "#888"
+        "terminal.border": "#888",
+        "statusBarItem.prominentBackground": "#dd0000",
+        "statusBarItem.prominentForeground": "#ffffff"
     },
     "workbench.colorTheme": "Visual Studio Dark",
     "workbench.editor.centeredLayoutAutoResize": false,
