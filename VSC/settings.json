@@ -396,5 +396,6 @@
         "Rscript": true
     },
     "MATLAB.showFeatureNotAvailableError": false,
-    "diffEditor.useInlineViewWhenSpaceIsLimited": false
+    "diffEditor.useInlineViewWhenSpaceIsLimited": false,
+    "monkeyC.developerKeyPath": "~/Dropbox/Resources/garmin_developer_key"
 }
