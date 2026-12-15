@@ -106,9 +106,9 @@ set PATH $PATH /home/waldir/.local/bin
 
 # Aliases for bat(cat)
 if type -q bat
-	alias cat "bat --plain"
+	alias cat "bat"
 else if type -q batcat
-	alias cat "batcat --plain"
+	alias cat "batcat"
 else
 	alias cat "cat"
 end
